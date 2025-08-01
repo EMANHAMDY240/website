@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+
+<h1>My Website</h1>
+<section>
+
+ <div>
+
+    <a href="#Home" >Home</a>
+    <a href="#Menu" >Menu</a>
+    <a href="#purchase" >purchase</a>
+    <a href="#Address" >address</a>
+    <a href="#contacts" >Contacts</a>
+
+ </div>
+
+<div id="Home"> 
+
+<h1>Our Recommended</h1>
+<h3>breakfast</h3>
+<h4>customer service : 4.5\5</h4>
+<h3>dinner</h3>
+<h4>customer service : 5\5</h4>
+<h3>snacks</h3>
+<h4>customer service : 4\5</h4>
+
+</div>
+
+<div id="Menu">
+
+    <h3>Menu </h3>
+
+<ul type="square">
+     <li>egg</li>
+     <li>Yogurt</li>
+     <li>bread</li>
+     <li>vegtables</li>
+     <li>Corn flakes</li>
+     <li>fish</li>
+     <li>chicken</li>
+     <li>fruits</li>
+    </ul> <hr>
+
+    <h3>snacks</h3><br>
+
+    <table border="3"> 
+<tr>
+    <th>drink</th>
+    <th>nuts</th>
+</tr>
+
+<tr>
+   <td>orange juice</td>
+   <td>Cashews</td>
+</tr>
+
+<tr>
+   <td>ice coffee</td>
+   <td> Ginkgo Nuts</td>
+</tr>
+
+<tr>
+   <td>coffee</td>
+   <td>Peanuts</td>
+</tr>
+    </table>
+</div>
+
+<div id="purchase">
+    <h2>Enter in website</h2>
+<form>
+<label for="fullname">fullname</label>
+<input type ="text" id="fullname" name="fullname" placeholder="Enter fullname"><br>
+
+<label for="email">Email</label>
+<input type = "email" id="email" name="email" placeholder="example@gmail.com"><br>
+
+<label for="phone">phone</label>
+<input type="number" id="phone" name="phone" placeholder="enter your phone number"><br>
+
+<label for="city">City</label>
+<select name="city" id="city">
+<option value="cairo">Cairo</option>
+<option value="alex">Alexandria</option>
+<option value="giza">Giza</option>
+</select><br>
+
+<button type="submit">Submit</button>
+</form>
+
+</div>
+
+<div id="Address">
+    <address>
+    <h2>can visit us in</h2>
+   <ul type="circle">
+   <li>alex _ mohammed nagb</li>
+   <li>alex _ sidi gaber</li>
+   <li>cairo _ Zamalek</li>
+   <li>Giza</li>
+   </ul>
+
+
+</address>
+</div>
+
+<div id="contacts">
+<h2>contact us</h2>
+    <p> phone :0120<sup>*******</sup></p>
+
+    <form>
+
+ <label for="message">Message</label>
+<textarea name="Message" id="message" rows="4" cols="20" placeholder="write something for us"></textarea>
+</form><hr>
+
+<p> make by Eman hamdy</p>
+</div>
+
+</section>
+   
+
+</body>
+</html>
